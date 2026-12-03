@@ -1,4 +1,4 @@
-<img width="735" height="769" alt="b0b1ce3082b8df2fa0726b340190184e" src="https://github.com/user-attachments/assets/7447b0ed-1100-4f0b-9bf6-9518f774f4cb" />
+https://www.pinterest.com/pin/1103593083721756666/
 
 <!--
 **CHR0MADRE4M/CHR0MADRE4M** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
