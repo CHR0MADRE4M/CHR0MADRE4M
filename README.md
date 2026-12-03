@@ -1,6 +1,4 @@
-<img width="735" height="618" alt="674e4b69365e99293b2beb9ecbb7f557" src="https://github.com/user-attachments/assets/ab6a1cf6-e8fd-414d-8ac9-182c4b34038a" />
-
-<img width="735" height="490" alt="41ff7b36d478efe1d143af3d5bbc8733" src="https://github.com/user-attachments/assets/ae431699-a0ce-4fb5-b13b-d18933146f0d" />
+<img width="735" height="769" alt="b0b1ce3082b8df2fa0726b340190184e" src="https://github.com/user-attachments/assets/7447b0ed-1100-4f0b-9bf6-9518f774f4cb" />
 
 <!--
 **CHR0MADRE4M/CHR0MADRE4M** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
