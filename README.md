@@ -1,4 +1,5 @@
-<img width="466" height="350" alt="Thiết kế chưa có tên" src="https://github.com/user-attachments/assets/1c81f392-068a-4f89-a952-d626a2737027" />
+<img width="736" height="736" alt="e5bef7fd424fae2b51103660fbcb531a" src="https://github.com/user-attachments/assets/61d7aa61-6652-4274-91d5-0a7d6dfc19df" />
+
 
 
 
